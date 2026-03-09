@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>For Abhilasha ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+width:750px;
+margin:auto;
+padding-top:80px;
+padding-bottom:200px;
+}
+
+/* heading */
+
+.special{
+font-family:"Great Vibes",cursive;
+font-size:55px;
+background:linear-gradient(90deg,#00eaff,#ffffff);
+-webkit-background-clip:text;
+color:transparent;
+text-shadow:0 0 25px rgba(0,255,255,0.8);
+margin-bottom:40px;
+}
+
+/* intro */
+
+.intro{
+font-size:28px;
+margin-bottom:40px;
+color:#e0f7ff;
+}
+
+/* sorry heading */
+
+.sorry{
+font-size:85px;
+font-weight:600;
+background:linear-gradient(90deg,#00eaff,#ffffff);
+-webkit-background-clip:text;
+color:transparent;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #00eaff;}
+to{text-shadow:0 0 40px #00eaff;}
+}
+
+.sorryList{
+font-size:22px;
+line-height:28px;
+color:#a6f7ff;
+margin-top:20px;
+}
+
+.letter{
+font-size:22px;
+line-height:1.8;
+margin-top:50px;
+min-height:150px;
+}
+
+.teddy{
+font-size:120px;
+margin-top:60px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+}
+
+.final{
+margin-top:50px;
+font-size:26px;
+line-height:1.7;
+}
+
+/* question */
+
+.question{
+margin-top:80px;
+font-size:32px;
+}
+
+button{
+padding:12px 25px;
+font-size:20px;
+border:none;
+border-radius:25px;
+margin:10px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff4b6e;
+color:white;
+}
+
+.no{
+background:#00eaff;
+color:#00333a;
+}
+
+/* hearts */
+
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh)}
+100%{transform:translateY(-10vh)}
+}
+
+/* popup */
+
+.popup{
+position:fixed;
+background:#00eaff;
+color:black;
+padding:10px 18px;
+border-radius:20px;
+font-weight:bold;
+animation:pop 3s linear;
+}
+
+@keyframes pop{
+0%{opacity:0; transform:scale(0)}
+30%{opacity:1; transform:scale(1.2)}
+100%{opacity:0; transform:translateY(-200px)}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="special">
+For My World Ki Sabse Pyaari Ladki ❤️
+</h1>
+
+<div class="intro">
+
+Uth gye aap… ☀️  
+<br>
+lekin seen karke reply nahi diya na aapne.  
+<br><br>
+I'm really very sorry betu 🥺💔
+
+</div>
+
+<div class="sorry">SORRY 😔</div>
+
+<div class="sorryList" id="sorryList"></div>
+
+<div class="letter" id="letter"></div>
+
+<div class="teddy">🧸💙</div>
+
+<div class="final">
+
+Please maaf kar do betu 🙏  
+<br><br>
+
+I really want to be with you ❤️  
+Mujhe kahin bhi nahi jana hai.  
+Sirf aapke saath rehna hai.  
+Aap meri duniya ho 🌍  
+You are my everything 💖
+
+</div>
+
+<div class="question">
+
+Kya aap abhi bhi gussa ho? 😔
+
+<br><br>
+
+<button class="yes" onclick="showSorry()">YES 😢</button>
+<button class="no" onclick="showLove()">NO ❤️</button>
+
+</div>
+
+</div>
+
+<script>
+
+/* 50 sorry */
+
+let list=""
+for(let i=0;i<50;i++){
+list+="SORRY 💙<br>"
+}
+document.getElementById("sorryList").innerHTML=list
+
+
+/* typing apology */
+
+let text="Abhilasha, mujhe pata hai maine galti ki hai aur shayad tum mujhse gussa ho. Lekin mera intention kabhi bhi tumhe hurt karne ka nahi tha. Tum mere liye bahut important ho. Jab tum mujhse baat nahi karti ho to mujhe bahut bura lagta hai. Main dil se sorry bol raha hu aur promise karta hu ki aage se kabhi aisi galti nahi hogi."
+
+let i=0
+
+function typing(){
+
+if(i<text.length){
+document.getElementById("letter").innerHTML+=text.charAt(i)
+i++
+setTimeout(typing,35)
+}
+
+}
+
+typing()
+
+
+/* floating hearts */
+
+for(let i=0;i<60;i++){
+
+let heart=document.createElement("div")
+
+heart.classList.add("heart")
+
+heart.innerHTML="💙"
+
+heart.style.left=Math.random()*100+"vw"
+
+heart.style.animationDuration=(Math.random()*4+3)+"s"
+
+document.body.appendChild(heart)
+
+}
+
+
+/* YES button */
+
+function showSorry(){
+
+for(let i=0;i<30;i++){
+
+let pop=document.createElement("div")
+
+pop.classList.add("popup")
+
+pop.innerHTML="SORRY 😢"
+
+pop.style.left=Math.random()*100+"vw"
+
+pop.style.top=Math.random()*80+"vh"
+
+document.body.appendChild(pop)
+
+setTimeout(()=>{pop.remove()},3000)
+
+}
+
+}
+
+
+/* NO button */
+
+function showLove(){
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div")
+
+heart.classList.add("popup")
+
+heart.innerHTML="LOVE YOU ❤️"
+
+heart.style.left=Math.random()*100+"vw"
+
+heart.style.top=Math.random()*80+"vh"
+
+document.body.appendChild(heart)
+
+setTimeout(()=>{heart.remove()},3000)
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
